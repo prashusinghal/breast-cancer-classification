@@ -190,7 +190,3 @@ This small public dataset and a single held-out split have uncertainty. Results 
 1. [scikit-learn Breast Cancer dataset API](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html)
 2. [scikit-learn Pipeline documentation](https://scikit-learn.org/stable/modules/compose.html#pipeline)
 3. [scikit-learn model evaluation documentation](https://scikit-learn.org/stable/modules/model_evaluation.html)
-
-## Transparent AI assistance disclosure
-
-OpenAI Codex and ChatGPT were used substantively for project planning, code generation, implementation guidance, debugging, documentation, and automated test assistance. The submitter personally performed the manual verification documented above. This disclosure does not claim that the submitter independently wrote all project code.
