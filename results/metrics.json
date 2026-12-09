@@ -1,0 +1,86 @@
+{
+  "dataset": {
+    "original_samples": 569,
+    "features": 30,
+    "class_counts": {
+      "malignant": 212,
+      "benign": 357
+    }
+  },
+  "split": {
+    "training_samples": 455,
+    "test_samples": 114,
+    "random_state": 42,
+    "stratified": true,
+    "training_class_counts": {
+      "malignant": 170,
+      "benign": 285
+    },
+    "test_class_counts": {
+      "malignant": 42,
+      "benign": 72
+    }
+  },
+  "duplicate_handling": {
+    "exact_duplicate_rows": 0,
+    "identical_feature_rows": 0,
+    "rows_removed": 0
+  },
+  "selection_rule": "Among non-baseline models, select highest mean 5-fold training-CV malignant recall; break ties by malignant F1, malignant precision, then accuracy.",
+  "selected_model": "Logistic Regression",
+  "test_metrics": {
+    "accuracy": 0.9824561403508771,
+    "malignant_precision": 0.9761904761904762,
+    "malignant_recall": 0.9761904761904762,
+    "malignant_f1": 0.9761904761904762,
+    "confusion_matrix_label_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        41,
+        1
+      ],
+      [
+        1,
+        71
+      ]
+    ],
+    "total_actual_malignant": 42,
+    "correctly_identified_malignant": 41,
+    "malignant_predicted_benign": 1,
+    "benign_predicted_malignant": 1,
+    "benign_recall_specificity": 0.9861111111111112,
+    "false_positive_rate": 0.013888888888888888,
+    "false_negative_rate": 0.023809523809523808,
+    "manual_malignant_recall": 0.9761904761904762,
+    "classification_report": {
+      "Malignant (0)": {
+        "precision": 0.9761904761904762,
+        "recall": 0.9761904761904762,
+        "f1-score": 0.9761904761904762,
+        "support": 42.0
+      },
+      "Benign (1)": {
+        "precision": 0.9861111111111112,
+        "recall": 0.9861111111111112,
+        "f1-score": 0.9861111111111112,
+        "support": 72.0
+      },
+      "accuracy": 0.9824561403508771,
+      "macro avg": {
+        "precision": 0.9811507936507937,
+        "recall": 0.9811507936507937,
+        "f1-score": 0.9811507936507937,
+        "support": 114.0
+      },
+      "weighted avg": {
+        "precision": 0.9824561403508771,
+        "recall": 0.9824561403508771,
+        "f1-score": 0.9824561403508771,
+        "support": 114.0
+      }
+    }
+  }
+}

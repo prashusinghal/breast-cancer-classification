@@ -1,0 +1,4 @@
+model,cv_accuracy_mean,cv_accuracy_std,cv_malignant_precision_mean,cv_malignant_precision_std,cv_malignant_recall_mean,cv_malignant_recall_std,cv_malignant_f1_mean,cv_malignant_f1_std
+Dummy (most frequent),0.626374,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+Logistic Regression,0.978022,0.010989,0.976975,0.023958,0.964706,0.032219,0.970308,0.015085
+Random Forest,0.964835,0.019658,0.949787,0.044854,0.958824,0.039460,0.953322,0.025413

@@ -1,0 +1,10 @@
+numpy==2.4.6
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+fastapi==0.166.0
+uvicorn==0.56.0
+pytest==9.2.0
+httpx==0.29.0
